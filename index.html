@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menya+ Youth Reproductive Health Platform</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#f7fff9;
+  color:#1b2a1b;
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:#0b6b3a;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px;
+  flex-wrap:wrap;
+  z-index:1000;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:0 10px;
+  cursor:pointer;
+  font-size:13px;
+}
+
+.logo{
+  color:white;
+  font-weight:bold;
+  font-size:18px;
+}
+
+.btns button{
+  border:none;
+  padding:6px 10px;
+  margin-left:5px;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+.lang{background:white;color:#0b6b3a;}
+.chat{background:#1fb86b;color:white;}
+
+/* SECTIONS */
+section{
+  padding:90px 10%;
+  display:none;
+}
+
+.active{display:block;}
+
+h2{
+  color:#0b6b3a;
+  margin-bottom:15px;
+}
+
+/* CARDS */
+.card{
+  background:white;
+  padding:15px;
+  border-left:5px solid #0b6b3a;
+  margin:10px 0;
+  border-radius:8px;
+}
+
+/* CHAT */
+.chatbox{
+  display:none;
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:320px;
+  background:white;
+  border:2px solid #0b6b3a;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.header{
+  background:#0b6b3a;
+  color:white;
+  padding:10px;
+  display:flex;
+  justify-content:space-between;
+}
+
+.body{
+  height:220px;
+  overflow:auto;
+  padding:10px;
+  font-size:13px;
+}
+
+.input{
+  display:flex;
+}
+
+input{
+  flex:1;
+  padding:8px;
+  border:none;
+  border-top:1px solid #ccc;
+}
+
+.send{
+  background:#1fb86b;
+  color:white;
+  border:none;
+  padding:8px;
+}
+
+/* LOCATION BOX */
+.location{
+  background:#e9f7ee;
+  padding:15px;
+  border-radius:10px;
+  border-left:5px solid #0b6b3a;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Menya+</div>
+
+  <div>
+    <a onclick="show('home')" id="navHome">Home</a>
+    <a onclick="show('problem')" id="navProblem">Problems</a>
+    <a onclick="show('solution')" id="navSolution">Solutions</a>
+    <a onclick="show('features')" id="navFeatures">Features</a>
+    <a onclick="show('impact')" id="navImpact">Impact</a>
+    <a onclick="show('services')" id="navServices">Services</a>
+    <a onclick="show('contact')" id="navContact">Contact</a>
+  </div>
+
+  <div class="btns">
+    <button class="lang" onclick="toggleLang()">KINY/EN</button>
+    <button class="chat" onclick="toggleChat()">AI Chat</button>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="active">
+
+<h2>🌟 Welcome to Menya+ Youth Space 🌟</h2>
+
+<div class="card">
+
+<p id="homeText">
+🌟 Welcome to Your Space of Growth and Possibility 🌟
+
+This is more than just a website—it’s a community built for you. A place where curiosity is celebrated, creativity is encouraged, and your voice truly matters.
+
+We believe every young person has the power to shape the future. Whether you dream of becoming an innovator, an artist, or a leader, this is where your journey begins.
+
+✨ Dive into inspiring content  
+✨ Discover tools to grow  
+✨ Connect with supportive peers  
+
+So step in, explore, and let’s build something extraordinary together 🚀
+</p>
+
+</div>
+
+<div class="card">
+<b>Menya+:</b> AI-powered safe reproductive health platform for youth in Rwanda.
+</div>
+
+</section>
+
+<!-- PROBLEMS -->
+<section id="problem">
+<h2>Problems Faced by Youth</h2>
+
+<div class="card">Stigma and fear of asking health questions</div>
+<div class="card">Misinformation from social media</div>
+<div class="card">Lack of privacy in health platforms</div>
+<div class="card">Rural youth exclusion (no internet)</div>
+<div class="card">Early pregnancy risks</div>
+<div class="card">Poor health education engagement</div>
+
+</section>
+
+<!-- SOLUTIONS -->
+<section id="solution">
+<h2>Solutions</h2>
+
+<div class="card">Anonymous AI health assistant</div>
+<div class="card">SMS-based access system</div>
+<div class="card">No account required (privacy first)</div>
+<div class="card">Kinyarwanda + English support</div>
+<div class="card">Interactive education system</div>
+
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+<h2>Features</h2>
+
+<div class="card">AI Smart Health Chat</div>
+<div class="card">Health tracking tools</div>
+<div class="card">Myth busting system</div>
+<div class="card">Youth-friendly design</div>
+
+</section>
+
+<!-- IMPACT -->
+<section id="impact">
+<h2>Impact</h2>
+
+<div class="card">Improves youth health awareness</div>
+<div class="card">Reduces misinformation</div>
+<div class="card">Increases rural inclusion</div>
+<div class="card">Reduces stigma</div>
+<div class="card">Supports better decision making</div>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Youth Services Location</h2>
+
+<div class="location">
+<b>Isange One Stop Center</b><br><br>
+Provides support for:
+<ul>
+<li>Gender-based violence support</li>
+<li>Psychological counseling</li>
+<li>Medical reproductive health services</li>
+<li>Legal assistance</li>
+</ul>
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Information</h2>
+
+<div class="card">
+<b>RSSB Contact:</b><br>
+Phone: 4044<br>
+Website: https://www.rssb.rw
+</div>
+
+<div class="card">
+<b>Menya+ Project Contact:</b><br>
+Phone: 0781282134
+</div>
+
+</section>
+
+<!-- CHAT -->
+<div class="chatbox" id="chatbox">
+  <div class="header">
+    <span>Menya AI Brain</span>
+    <button onclick="toggleChat()">X</button>
+  </div>
+
+  <div class="body" id="chatBody"></div>
+
+  <div class="input">
+    <input id="msg" placeholder="Ask a question..." />
+    <button class="send" onclick="send()">Send</button>
+  </div>
+</div>
+
+<script>
+
+let lang = "en";
+
+/* NAV */
+function show(id){
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById(id).classList.add("active");
+}
+
+/* REAL LANGUAGE SWITCH */
+function toggleLang(){
+
+  lang = (lang === "en") ? "kin" : "en";
+
+  /* HOME TEXT */
+  if(lang === "kin"){
+    document.getElementById("homeText").innerText =
+`🌟 Murakaza neza mu muryango wa Menya+ 🌟
+
+Iyi si website gusa—ni umuryango w’urubyiruko aho ibitekerezo byawe bifite agaciro.
+
+Twizera ko buri musore n’inkumi bafite ubushobozi bwo guhindura ejo hazaza.
+
+✨ Menya ibintu bishya  
+✨ Wige kandi utere imbere  
+✨ Huza n’abandi  
+
+Tangira urugendo rwawe hano 🚀`;
+    
+    /* NAV */
+    document.getElementById("navHome").innerText="Ahabanza";
+    document.getElementById("navProblem").innerText="Ibibazo";
+    document.getElementById("navSolution").innerText="Ibisubizo";
+    document.getElementById("navFeatures").innerText="Ibiranga";
+    document.getElementById("navImpact").innerText="Ingaruka";
+    document.getElementById("navServices").innerText="Serivisi";
+    document.getElementById("navContact").innerText="Twandikire";
+  }
+  else{
+    location.reload(); // simple reset back to English
+  }
+}
+
+/* CHAT AI */
+function send(){
+  let input=document.getElementById("msg");
+  let box=document.getElementById("chatBody");
+
+  let msg=input.value.toLowerCase();
+  if(!msg) return;
+
+  box.innerHTML+=`<p><b>You:</b> ${msg}</p>`;
+
+  let reply="I am here to help you.";
+
+  if(msg.includes("period")){
+    reply="Periods are normal and part of reproductive health.";
+  }
+  else if(msg.includes("pregnancy")){
+    reply="Pregnancy happens when sperm meets egg.";
+  }
+  else if(msg.includes("hiv")){
+    reply="HIV can be prevented with safe practices and testing.";
+  }
+  else{
+    reply="For more accurate help, visit Isange One Stop Center.";
+  }
+
+  box.innerHTML+=`<p><b>AI:</b> ${reply}</p>`;
+  input.value="";
+  box.scrollTop=box.scrollHeight;
+}
+
+/* CHAT */
+function toggleChat(){
+  let c=document.getElementById("chatbox");
+  c.style.display=(c.style.display==="block")?"none":"block";
+}
+
+</script>
+
+</body>
+</html>
